@@ -4,7 +4,7 @@ name: Terraform lint and plan.
 on:
   push:
     branches: ["main"] # the pipeline canbe triggered when there is a push to the main branch 
-  pull-request:
+  pull_request:
     branches: ["main"] # the pipeline canbe triggered when there is a pr to the main branch. 
 
 jobs: # a series of steps to be performed or execute
