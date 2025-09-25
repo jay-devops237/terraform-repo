@@ -1,0 +1,23 @@
+name: Terraform lint and plan.
+
+# this is the event trigger
+on:
+  push:
+    branches: ["main"] # the pipeline canbe triggered when there is a push to the main branch 
+  pull-request:
+    branches: ["main"] # the pipeline canbe triggered when there is a pr to the main branch. 
+
+jobs: # a series of steps to be performed or execute
+
+  terraform-plan: # name of the job
+    runs-on: ubuntu-latest  # defines the runner where your job would execute its steps. The runner could be self hosted or a github provided one (ubuntu-latest, windows,macos)
+    steps: # A step is a command or action to be ran on the server provided for the job. Within a job a the first steps runs before the second. 
+      - name: update apt
+        run: apt get update -y && apt get upgrade -y 
+      - name: say Hello 
+        run: echo "Hello"
+
+
+
+    
+
