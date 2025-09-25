@@ -13,7 +13,7 @@ jobs: # a series of steps to be performed or execute
     runs-on: ubuntu-latest  # defines the runner where your job would execute its steps. The runner could be self hosted or a github provided one (ubuntu-latest, windows,macos)
     steps: # A step is a command or action to be ran on the server provided for the job. Within a job a the first steps runs before the second. 
       - name: update apt
-        run: apt get update -y && apt get upgrade -y 
+        run: sudo apt-get update -y &&  sudo apt-get upgrade -y 
       - name: say Hello 
         run: echo "Hello"
 
